@@ -27,13 +27,13 @@ ask if context missing
 
 CURRENT TASK
 
-<describe current action>
+Initialize workflow test and verify template usage.
 
 ---
 
 SESSION OBJECTIVE
 
-<desired outcome>
+Confirm that the workflow template can carry project state across sessions.
 
 ---
 

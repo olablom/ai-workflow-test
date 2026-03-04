@@ -1,10 +1,10 @@
 # PROJECT CONTEXT
 
 PROJECT
-<project name>
+AI Workflow Test
 
 CURRENT MILESTONE
-<current milestone>
+Verify template workflow across ChatGPT sessions.
 
 ARCHITECTURE
 planner → implementer → reviewer → memory
